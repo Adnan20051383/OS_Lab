@@ -1,0 +1,1 @@
+savedcmd_/home/adnan/Desktop/os_lab3/q2/birthday_module.mod := printf '%s\n'   birthday_module.o | awk '!x[$$0]++ { print("/home/adnan/Desktop/os_lab3/q2/"$$0) }' > /home/adnan/Desktop/os_lab3/q2/birthday_module.mod

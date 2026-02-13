@@ -1,0 +1,1 @@
+savedcmd_/home/adnan/Desktop/os_lab3/q2/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/adnan/Desktop/os_lab3/q2/Module.symvers -T /home/adnan/Desktop/os_lab3/q2/modules.order -i Module.symvers -e 

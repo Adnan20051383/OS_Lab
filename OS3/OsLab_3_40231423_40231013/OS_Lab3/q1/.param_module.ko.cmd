@@ -1,0 +1,1 @@
+savedcmd_/home/adnan/Desktop/os_lab3/q1/param_module.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/adnan/Desktop/os_lab3/q1/param_module.ko /home/adnan/Desktop/os_lab3/q1/param_module.o /home/adnan/Desktop/os_lab3/q1/param_module.mod.o

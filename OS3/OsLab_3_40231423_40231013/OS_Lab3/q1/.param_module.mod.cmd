@@ -1,0 +1,1 @@
+savedcmd_/home/adnan/Desktop/os_lab3/q1/param_module.mod := printf '%s\n'   param_module.o | awk '!x[$$0]++ { print("/home/adnan/Desktop/os_lab3/q1/"$$0) }' > /home/adnan/Desktop/os_lab3/q1/param_module.mod
